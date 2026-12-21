@@ -1,4 +1,4 @@
-# pixel-programming
+# Rasterization
 
 Software rasterization from scratch in plain Python: pixels live in a 2D list
 and are written out as a binary PPM (P6) image.
